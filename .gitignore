@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.vercel/
+test-results/
+playwright-report/
+.DS_Store
+.ruff_cache/
